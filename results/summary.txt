@@ -1,0 +1,8 @@
+# Experiment results
+
+          accuracy  precision  recall      f1     auc
+model                                                
+CNN         0.7821     0.5690  0.7857  0.6600  0.8450
+ResNet50    0.9167     0.8718  0.8095  0.8395  0.9355
+
+Single-seed pilot; these metrics are not evidence of clinical validity. Review Grad-CAM figures manually before drawing conclusions.
